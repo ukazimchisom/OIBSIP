@@ -49,7 +49,7 @@ A clean, dependency-free to-do list application built with **HTML5, CSS3, and Va
 
 ## 🎬 Demo
 
-<video controls src="assets/Todo.mp4" title="Title"></video>
+[Watch Todo App Demo](https://github.com/ukazimchisom/OIBSIP/releases/download/v1.0.0/Todo.mp4)
 
 ## Screenshot
 
