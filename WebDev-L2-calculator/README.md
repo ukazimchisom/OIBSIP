@@ -14,7 +14,7 @@ A browser-based calculator built with vanilla HTML, CSS, and JavaScript.
 
 ## Demo
 
-<video controls src="assets/calculator.mp4" title="Title"></video>
+[Watch Calculator Demo](https://github.com/ukazimchisom/OIBSIP/releases/download/v1.0.0/calculator.mp4)
 
 ## Usage
 
