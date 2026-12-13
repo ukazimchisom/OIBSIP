@@ -51,7 +51,13 @@ It's designed as:
 
 ## 🎮 Demo
 
-<video controls src="assets/login.mp4" title="Title"></video>
+## 🎮 Demo
+
+[Watch Login Authentication System Demo](https://github.com/ukazimchisom/OIBSIP/releases/download/v1.0.0/login.mp4)
+
+## Screenshot
+
+![Login Authentication System screenshot](/webDev-L2-Login-authentication-system/images/login.png)
 
 ## Screenshot ![Todo App screenshot](/webDev-L2-Login-authentication-system/images/login.png)
 
