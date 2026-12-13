@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator">
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <span class="moon-icon">☾</span>
+      </div>
+
+      <!-- Display -->
+      <div class="display">
+        <div class="display-history" id="history"></div>
+        <div class="display-current" id="current">73</div>
+      </div>
+
+      <!-- Toggle Switch -->
+      <div class="toggle-container">
+        <div class="toggle-switch">
+          <span class="toggle-knob">☾</span>
+          <span class="toggle-icon">☀</span>
+        </div>
+        <span class="toggle-label">Night mode ☾</span>
+      </div>
+
+      <!-- Buttons Grid -->
+      <div class="buttons">
+        <button class="btn" data-digit="1">1</button>
+        <button class="btn" data-digit="2">2</button>
+        <button class="btn" data-digit="3">3</button>
+        <button class="btn btn-operator" data-operator="÷" aria-label="divide">
+          /
+        </button>
+
+        <button class="btn" data-digit="4">4</button>
+        <button class="btn" data-digit="5">5</button>
+        <button class="btn" data-digit="6">6</button>
+        <button
+          class="btn btn-operator"
+          data-operator="×"
+          aria-label="multiply"
+        >
+          ×
+        </button>
+
+        <button class="btn" data-digit="7">7</button>
+        <button class="btn" data-digit="8">8</button>
+        <button class="btn" data-digit="9">9</button>
+        <button
+          class="btn btn-operator"
+          data-operator="−"
+          aria-label="subtract"
+        >
+          −
+        </button>
+
+        <button class="btn" data-digit="0">0</button>
+        <button class="btn" data-action="decimal">.</button>
+        <button class="btn btn-equals" data-action="equals" aria-label="equals">
+          =
+        </button>
+        <button class="btn btn-operator" data-operator="+" aria-label="add">
+          +
+        </button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

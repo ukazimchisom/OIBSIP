@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>My Todo List</h1>
+      <form id="task-form" class="task-form">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="What needs to be done?"
+          autocomplete="off"
+        />
+        <button type="submit">Add Task</button>
+      </form>
+      <section class="lists">
+        <section class="list">
+          <h2>Pending <span id="pending-count" class="count"></span></h2>
+          <ul id="pending-list" class="task-list"></ul>
+        </section>
+        <section class="list">
+          <h2>Completed <span id="completed-count" class="count"></span></h2>
+          <ul id="completed-list" class="task-list"></ul>
+        </section>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
